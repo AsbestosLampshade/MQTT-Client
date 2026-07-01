@@ -1,0 +1,8 @@
+#line 1 "/mnt/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/data/packages/esp8266/tools/mklittlefs/3.1.0-gcc10.3-e5f9fec/package.json"
+{
+   "description": "littlefs-utility",
+   "name": "mklittlefs",
+   "system": [ "linux_x86_64" ],
+   "url": "https://github.com/earlephilhower/esp-quick-toolchain",
+   "version": "5.100300.220621"
+}

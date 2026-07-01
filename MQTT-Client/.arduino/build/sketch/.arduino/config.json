@@ -1,0 +1,8 @@
+#line 1 "/mnt/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/config.json"
+{
+  "port": "/dev/ttyUSB0",
+  "board": "esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast",
+  "serial": {
+    "baudRate": 115200
+  }
+}

@@ -1,0 +1,6 @@
+directories:
+    data: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/data
+    downloads: /home/alfaugus/.arduino-cli-shared/downloads
+    user: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/user
+network:
+    connection_timeout: 600s

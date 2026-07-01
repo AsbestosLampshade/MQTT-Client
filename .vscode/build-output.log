@@ -1,0 +1,53 @@
+# Arduino 编译输出日志
+# 生成时间: 2026-03-29T18:35:33.874Z
+# 此文件用于 AI 助手分析编译错误
+──────────────────────────────────────────────────
+[2026/3/30 00:05:33] [INFO] 开始上传: MQTT-Client
+[2026/3/30 00:05:33] [INFO] 目标板卡: esp8266:esp8266:nodemcuv2
+[2026/3/30 00:05:33] [INFO] 目标端口: /dev/ttyUSB0
+[2026/3/30 00:05:33] [INFO] 构建目录: /home/alfaugus/data/Projects/Arduino/MQTT-Client/.arduino/build
+[2026/3/30 00:05:33] [INFO] ──────────────────────────────────────────────────
+[2026/3/30 00:05:33] [INFO] ============================================================
+[2026/3/30 00:05:33] [INFO] [INFO] 开始上传: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026/3/30 00:05:33] [INFO] [INFO] 目标板卡: esp8266:esp8266:nodemcuv2
+[2026/3/30 00:05:33] [INFO] [INFO] 目标端口: /dev/ttyUSB0
+[2026/3/30 00:05:33] [INFO] [INFO] 构建目录: /home/alfaugus/data/Projects/Arduino/MQTT-Client/.arduino/build
+[2026/3/30 00:05:33] [INFO] ============================================================
+[2026/3/30 00:05:34] [INFO] "/mnt/data/Projects/Arduino/MQTT-Client/.arduino-cli/data/packages/esp8266/tools/python3/3.7.2-post1/python3" -I "/mnt/data/Projects/Arduino/MQTT-Client/.arduino-cli/data/packages/esp8266/hardware/esp8266/3.1.2/tools/upload.py" --chip esp8266 --port "/dev/ttyUSB0" --baud "115200" ""  --before default_reset --after hard_reset write_flash 0x0 "/home/alfaugus/data/Projects/Arduino/MQTT-Client/.arduino/build/MQTT-Client.ino.bin"
+[2026/3/30 00:05:34] [INFO] esptool.py v3.0
+[2026/3/30 00:05:34] [INFO] Serial port /dev/ttyUSB0
+[2026/3/30 00:05:34] [INFO] Connecting...
+[2026/3/30 00:05:34] [INFO] .
+[2026/3/30 00:05:35] [INFO] Chip is ESP8266EX
+[2026/3/30 00:05:35] [INFO] Features: WiFi
+[2026/3/30 00:05:35] [INFO] Crystal is 26MHz
+[2026/3/30 00:05:35] [INFO] MAC: c8:c9:a3:61:db:78
+[2026/3/30 00:05:35] [INFO] Uploading stub...
+[2026/3/30 00:05:35] [INFO] Running stub...
+[2026/3/30 00:05:35] [INFO] Stub running...
+[2026/3/30 00:05:35] [INFO] Configuring flash size...
+[2026/3/30 00:05:35] [INFO] Auto-detected Flash size: 4MB
+[2026/3/30 00:05:35] [INFO] Compressed 293472 bytes to 215328...
+[2026/3/30 00:05:35] [INFO] Writing at 0x00000000... (7 %)
+[2026/3/30 00:05:37] [INFO] Writing at 0x00004000... (14 %)
+[2026/3/30 00:05:38] [INFO] Writing at 0x00008000... (21 %)
+[2026/3/30 00:05:40] [INFO] Writing at 0x0000c000... (28 %)
+[2026/3/30 00:05:41] [INFO] Writing at 0x00010000... (35 %)
+[2026/3/30 00:05:43] [INFO] Writing at 0x00014000... (42 %)
+[2026/3/30 00:05:44] [INFO] Writing at 0x00018000... (50 %)
+[2026/3/30 00:05:46] [INFO] Writing at 0x0001c000... (57 %)
+[2026/3/30 00:05:47] [INFO] Writing at 0x00020000... (64 %)
+[2026/3/30 00:05:48] [INFO] Writing at 0x00024000... (71 %)
+[2026/3/30 00:05:50] [INFO] Writing at 0x00028000... (78 %)
+[2026/3/30 00:05:51] [INFO] Writing at 0x0002c000... (85 %)
+[2026/3/30 00:05:53] [INFO] Writing at 0x00030000... (92 %)
+[2026/3/30 00:05:54] [INFO] Writing at 0x00034000... (100 %)
+[2026/3/30 00:05:55] [INFO] Wrote 293472 bytes (215328 compressed) at 0x00000000 in 19.0 seconds (effective 123.8 kbit/s)...
+[2026/3/30 00:05:55] [INFO] Hash of data verified.
+[2026/3/30 00:05:55] [INFO] Leaving...
+[2026/3/30 00:05:55] [INFO] Hard resetting via RTS pin...
+[2026/3/30 00:06:00] [INFO] New upload port: /dev/ttyUSB0 (serial)
+[2026/3/30 00:06:00] [INFO] [SUCCESS] 上传成功!
+[2026/3/30 00:06:00] [INFO] ──────────────────────────────────────────────────
+[2026/3/30 00:06:00] [SUCCESS] 上传成功！
+[2026/3/30 00:06:00] [INFO] 耗时: 26.7s

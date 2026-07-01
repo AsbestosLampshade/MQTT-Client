@@ -1,0 +1,24 @@
+# Arduino 编译输出日志
+# 生成时间: 2026-03-26T11:48:17.798Z
+# 此文件用于 AI 助手分析编译错误
+──────────────────────────────────────────────────
+[2026/3/26 17:18:17] [INFO] 开始上传: MQTT-Client
+[2026/3/26 17:18:17] [INFO] 目标板卡: esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast
+[2026/3/26 17:18:17] [INFO] 目标端口: /dev/ttyUSB0
+[2026/3/26 17:18:17] [INFO] 构建目录: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build
+[2026/3/26 17:18:17] [INFO] ──────────────────────────────────────────────────
+[2026/3/26 17:18:17] [INFO] ============================================================
+[2026/3/26 17:18:17] [INFO] [INFO] 开始上传: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026/3/26 17:18:17] [INFO] [INFO] 目标板卡: esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast
+[2026/3/26 17:18:17] [INFO] [INFO] 目标端口: /dev/ttyUSB0
+[2026/3/26 17:18:17] [INFO] [INFO] 构建目录: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build
+[2026/3/26 17:18:17] [INFO] ============================================================
+[2026/3/26 17:18:19] [INFO] "/mnt/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/data/packages/esp8266/tools/python3/3.7.2-post1/python3" -I "/mnt/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/data/packages/esp8266/hardware/esp8266/3.1.2/tools/upload.py" --chip esp8266 --port "/dev/ttyUSB0" --baud "115200" ""  --before default_reset --after hard_reset write_flash 0x0 "/home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build/MQTT-Client.ino.bin"
+[2026/3/26 17:18:19] [ERROR] A fatal esptool.py error occurred: [Errno 2] could not open port /dev/ttyUSB0: [Errno 2] No such file or directory: '/dev/ttyUSB0'
+[2026/3/26 17:18:19] [INFO] esptool.py v3.0
+[2026/3/26 17:18:19] [INFO] Serial port /dev/ttyUSB0
+[2026/3/26 17:18:24] [INFO] New upload port: /dev/ttyUSB0 (serial)
+[2026/3/26 17:18:24] [INFO] [SUCCESS] 上传成功!
+[2026/3/26 17:18:24] [INFO] ──────────────────────────────────────────────────
+[2026/3/26 17:18:24] [SUCCESS] 上传成功！
+[2026/3/26 17:18:24] [INFO] 耗时: 6.7s

@@ -1,0 +1,9 @@
+cache:
+    api2:
+        arduino:
+            cc/boards/v1/boards?vid-pid=0x1a86-0x7523:
+                data: '[]'
+                ts: 2026-03-25T22:00:08.704933939+05:30
+installation:
+    id: ede1b632-6bb6-4e7d-90c1-db4c20d9e5fc
+    secret: 3f488fee-81c1-4749-8939-d6d3367ba680

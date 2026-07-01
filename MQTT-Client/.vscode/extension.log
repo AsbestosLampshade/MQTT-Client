@@ -1,0 +1,1205 @@
+
+======================================================================
+[2026-03-23 23:44:55.444] Arduino Extension 启动 (v0.2.1)
+  平台: linux x64
+  VS Code: 1.112.0
+  Node: v22.22.0
+======================================================================
+[2026-03-23 23:44:55.445][INFO] 板卡缓存目录: /home/alfaugus/.config/Code/User/globalStorage/oakiot.vscode-arduino-cli
+[2026-03-23 23:44:55.445][INFO] [BoardListHistory] 已初始化，加载了 0 个板卡记录，0 个端口记录
+[2026-03-23 23:44:55.447][INFO] [BuildOutputWebview] 编译日志缓存路径: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.vscode/build-output.log
+[2026-03-23 23:44:55.448][INFO] 刷新板卡列表...
+[2026-03-23 23:44:55.448][INFO] 获取板卡列表...
+[2026-03-23 23:44:55.449][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-23 23:44:55.460][INFO] 刷新板卡管理器...
+[2026-03-23 23:44:55.461][INFO] 获取已安装的平台列表...
+[2026-03-23 23:44:55.461][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-23 23:44:55.473][INFO] 获取已安装库列表...
+[2026-03-23 23:44:55.473][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-23 23:44:55.495][INFO] 已注册调试命令
+[2026-03-23 23:44:55.496][INFO] 正在检测 Arduino CLI...
+[2026-03-23 23:44:55.498][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-23 23:44:55.506][INFO] Arduino CLI 插件激活完成
+[2026-03-23 23:44:55.562][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-23 23:44:55.562][INFO] Arduino CLI 已就绪: arduino-cli
+[2026-03-23 23:44:55.562][INFO] 版本: 1.4.1
+[2026-03-23 23:44:55.562][INFO] 刷新板卡列表...
+[2026-03-23 23:44:55.562][INFO] 获取板卡列表...
+[2026-03-23 23:44:55.563][INFO] 获取板卡列表...
+[2026-03-23 23:44:55.563][INFO] 已创建项目本地 Arduino CLI 配置目录: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli
+[2026-03-23 23:44:55.564][INFO] 使用全局共享下载目录: /home/alfaugus/.arduino-cli-shared/downloads
+[2026-03-23 23:44:55.565][INFO] 已创建/更新项目本地 Arduino CLI 配置: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/arduino-cli.yaml
+[2026-03-23 23:44:55.565][INFO] 库目录: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/user/libraries
+[2026-03-23 23:44:55.565][INFO] 下载目录: /home/alfaugus/.arduino-cli-shared/downloads
+[2026-03-23 23:44:55.565][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-23 23:44:55.572][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-23 23:44:55.580][INFO] [BoardDiscovery] 启动板卡实时发现...
+[2026-03-23 23:44:55.588][INFO] [BoardDiscovery] 监听进程已启动
+[2026-03-23 23:44:55.589][INFO] 启动时自动更新 Library Index...
+[2026-03-23 23:44:55.593][INFO] 已创建 Copilot 指令文件: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.github/copilot-instructions.md
+[2026-03-23 23:44:55.593][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-23 23:44:55.593][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-23 23:44:55.602][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-23 23:44:55.602][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-23 23:44:55.612][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-23 23:44:55.612][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-23 23:44:56.020][INFO] [BoardDiscovery] 端口添加: /dev/ttyS0 - Serial Port
+[2026-03-23 23:44:56.020][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-23 23:44:56.020][INFO] 刷新板卡列表...
+[2026-03-23 23:44:56.020][INFO] 获取板卡列表...
+[2026-03-23 23:44:56.021][INFO] [BoardDiscovery] 端口添加: /dev/ttyUSB0 - Serial Port (USB)
+[2026-03-23 23:44:56.021][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-23 23:44:56.021][INFO] 刷新板卡列表...
+[2026-03-23 23:44:56.021][INFO] 获取板卡列表...
+[2026-03-23 23:44:56.021][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-23 23:44:56.034][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-23 23:44:56.190][INFO] 获取已安装的平台列表...
+[2026-03-23 23:44:56.191][INFO] 获取已安装库列表...
+[2026-03-23 23:44:56.191][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-23 23:44:56.202][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-23 23:45:05.300][INFO] 找到 0 个已安装的库
+[2026-03-23 23:45:05.300][INFO] 搜索库: (全部)...
+[2026-03-23 23:45:05.301][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search --format json
+[2026-03-23 23:45:05.319][INFO] 找到 0 个已安装的平台
+[2026-03-23 23:45:05.320][INFO] 找到 0 个已安装的库
+[2026-03-23 23:45:05.339][INFO] 找到 0 个已安装的平台
+[2026-03-23 23:45:05.339][INFO] 搜索平台（全部）...
+[2026-03-23 23:45:05.339][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core search --additional-urls https://arduino.esp8266.com/stable/package_esp8266com_index.json --format json
+[2026-03-23 23:45:07.378][INFO] 获取已安装库列表...
+[2026-03-23 23:45:07.379][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-23 23:45:07.398][INFO] 获取已安装的平台列表...
+[2026-03-23 23:45:07.398][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-23 23:45:07.724][INFO] 找到 0 个已安装的库
+[2026-03-23 23:45:07.788][INFO] 搜索到 9093 个库
+[2026-03-23 23:45:07.794][INFO] 加载了 9093 个库
+[2026-03-23 23:45:07.889][INFO] 找到 0 个已安装的平台
+[2026-03-23 23:45:07.890][INFO] 找到 37 个可用平台
+[2026-03-23 23:45:07.890][INFO] 加载了 37 个平台
+[2026-03-23 23:45:21.072][INFO] 找到 2 个端口
+[2026-03-23 23:45:21.073][INFO] 获取所有已安装的板卡...
+[2026-03-23 23:45:21.073][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-23 23:45:21.108][INFO] 找到 2 个端口
+[2026-03-23 23:45:21.108][INFO] 获取所有已安装的板卡...
+[2026-03-23 23:45:21.108][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-23 23:45:21.382][INFO] 找到 0 个已安装的板卡
+[2026-03-23 23:45:21.383][INFO] 加载了 0 个平台，共 0 个板卡
+[2026-03-23 23:45:21.413][INFO] 找到 0 个已安装的板卡
+[2026-03-23 23:45:21.414][INFO] 加载了 0 个平台，共 0 个板卡
+[2026-03-23 23:45:21.552][INFO] 找到 2 个端口
+[2026-03-23 23:45:21.552][INFO] 获取所有已安装的板卡...
+[2026-03-23 23:45:21.553][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-23 23:45:21.583][INFO] 找到 2 个端口
+[2026-03-23 23:45:21.584][INFO] 获取所有已安装的板卡...
+[2026-03-23 23:45:21.584][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-23 23:45:21.898][INFO] 找到 0 个已安装的板卡
+[2026-03-23 23:45:21.898][INFO] 加载了 0 个平台，2 个端口
+[2026-03-23 23:45:21.907][INFO] 找到 0 个已安装的板卡
+[2026-03-23 23:45:21.907][INFO] 加载了 0 个平台，共 0 个板卡
+[2026-03-23 23:45:21.994][INFO] 找到 2 个端口
+[2026-03-23 23:45:21.994][INFO] 获取所有已安装的板卡...
+[2026-03-23 23:45:21.995][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-23 23:45:22.297][INFO] 找到 0 个已安装的板卡
+[2026-03-23 23:45:22.297][INFO] 加载了 0 个平台，共 0 个板卡
+[2026-03-23 23:46:16.980][INFO] Arduino CLI 插件正在停用...
+[2026-03-23 23:46:16.981][INFO] 串口监视器(Terminal)已释放
+[2026-03-23 23:46:16.981][INFO] 串口监视器(WebView)已释放
+[2026-03-23 23:46:16.982][INFO] [BoardDiscovery] 释放资源...
+[2026-03-23 23:46:16.982][INFO] [BoardDiscovery] 停止板卡发现监听
+[2026-03-23 23:46:16.983][INFO] [BoardDiscovery] 终止进程树，PID: 6932
+[2026-03-23 23:46:16.988][INFO] [BoardDiscovery] 资源已释放
+[2026-03-23 23:46:16.988][INFO] Arduino Extension 关闭
+──────────────────────────────────────────────────────────────────────
+[2026-03-23 23:46:17.079][FATAL] [Global] 未捕获的异常: Channel has been closed
+  Stack: Error: Channel has been closed
+	at i (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:501:3935)
+	at Object.info (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:501:4305)
+	at WT.info (/opt/visual-studio-code/resources/app/extensions/json-language-features/client/dist/node/jsonClientMain.js:14:709)
+	at ChildProcess.<anonymous> (/opt/visual-studio-code/resources/app/extensions/json-language-features/client/dist/node/jsonClientMain.js:19:48759)
+	at ChildProcess.emit (node:events:519:28)
+	at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+	at Process.callbackTrampoline (node:internal/async_hooks:130:17)
+
+======================================================================
+[2026-03-25 21:59:00.568] Arduino Extension 启动 (v0.2.1)
+  平台: linux x64
+  VS Code: 1.112.0
+  Node: v22.22.0
+======================================================================
+[2026-03-25 21:59:00.569][INFO] 板卡缓存目录: /home/alfaugus/.config/Code/User/globalStorage/oakiot.vscode-arduino-cli
+[2026-03-25 21:59:00.570][INFO] [BoardListHistory] 已初始化，加载了 0 个板卡记录，0 个端口记录
+[2026-03-25 21:59:00.571][INFO] [BuildOutputWebview] 编译日志缓存路径: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.vscode/build-output.log
+[2026-03-25 21:59:00.571][INFO] 刷新板卡列表...
+[2026-03-25 21:59:00.572][INFO] 获取板卡列表...
+[2026-03-25 21:59:00.572][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-25 21:59:00.583][INFO] 刷新板卡管理器...
+[2026-03-25 21:59:00.583][INFO] 获取已安装的平台列表...
+[2026-03-25 21:59:00.583][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-25 21:59:00.592][INFO] 获取已安装库列表...
+[2026-03-25 21:59:00.593][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-25 21:59:00.611][INFO] 已注册调试命令
+[2026-03-25 21:59:00.612][INFO] 正在检测 Arduino CLI...
+[2026-03-25 21:59:00.613][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-25 21:59:00.623][INFO] Arduino CLI 插件激活完成
+[2026-03-25 21:59:00.865][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-25 21:59:00.865][INFO] 使用全局共享下载目录: /home/alfaugus/.arduino-cli-shared/downloads
+[2026-03-25 21:59:00.900][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 21:59:00.911][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-25 21:59:00.911][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 21:59:00.921][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-25 21:59:00.921][INFO] Arduino CLI 已就绪: arduino-cli
+[2026-03-25 21:59:00.921][INFO] 版本: 1.4.1
+[2026-03-25 21:59:00.922][INFO] 刷新板卡列表...
+[2026-03-25 21:59:00.922][INFO] 获取板卡列表...
+[2026-03-25 21:59:00.922][INFO] 获取板卡列表...
+[2026-03-25 21:59:00.923][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 21:59:00.934][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 21:59:00.947][INFO] [BoardDiscovery] 启动板卡实时发现...
+[2026-03-25 21:59:00.961][INFO] [BoardDiscovery] 监听进程已启动
+[2026-03-25 21:59:00.961][INFO] 启动时自动更新 Library Index...
+[2026-03-25 21:59:00.962][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-25 21:59:00.962][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 21:59:02.066][INFO] [BoardDiscovery] 端口添加: /dev/ttyS0 - Serial Port
+[2026-03-25 21:59:02.066][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-25 21:59:02.066][INFO] 刷新板卡列表...
+[2026-03-25 21:59:02.066][INFO] 获取板卡列表...
+[2026-03-25 21:59:02.067][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 21:59:02.092][INFO] 找到 0 个已安装的库
+[2026-03-25 21:59:02.093][INFO] 找到 0 个已安装的平台
+[2026-03-25 21:59:02.706][INFO] 找到 1 个端口
+[2026-03-25 21:59:02.706][INFO] 获取所有已安装的板卡...
+[2026-03-25 21:59:02.706][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 21:59:02.715][INFO] 找到 1 个端口
+[2026-03-25 21:59:02.715][INFO] 获取所有已安装的板卡...
+[2026-03-25 21:59:02.715][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 21:59:02.726][INFO] 找到 1 个端口
+[2026-03-25 21:59:02.726][INFO] 获取所有已安装的板卡...
+[2026-03-25 21:59:02.726][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 21:59:03.116][INFO] 找到 0 个已安装的板卡
+[2026-03-25 21:59:03.117][INFO] 加载了 0 个平台，共 0 个板卡
+[2026-03-25 21:59:03.139][INFO] 找到 0 个已安装的板卡
+[2026-03-25 21:59:03.139][INFO] 加载了 0 个平台，1 个端口
+[2026-03-25 21:59:03.833][INFO] 找到 0 个已安装的板卡
+[2026-03-25 21:59:03.833][INFO] 加载了 0 个平台，共 0 个板卡
+[2026-03-25 21:59:03.869][INFO] 找到 1 个端口
+[2026-03-25 21:59:03.869][INFO] 获取所有已安装的板卡...
+[2026-03-25 21:59:03.869][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 21:59:04.447][INFO] 找到 0 个已安装的板卡
+[2026-03-25 21:59:04.448][INFO] 加载了 0 个平台，共 0 个板卡
+[2026-03-25 21:59:51.194][INFO] [BoardDiscovery] 端口添加: /dev/ttyUSB0 - Serial Port (USB)
+[2026-03-25 21:59:51.194][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-25 21:59:51.194][INFO] 刷新板卡列表...
+[2026-03-25 21:59:51.194][INFO] 获取板卡列表...
+[2026-03-25 21:59:51.194][INFO] 获取板卡列表...
+[2026-03-25 21:59:51.195][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 21:59:51.207][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:00:08.711][INFO] 找到 2 个端口
+[2026-03-25 22:00:08.711][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:00:08.711][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:00:08.724][INFO] 找到 2 个端口
+[2026-03-25 22:00:08.724][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:00:08.725][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:00:09.056][INFO] 找到 0 个已安装的板卡
+[2026-03-25 22:00:09.056][INFO] 加载了 0 个平台，共 0 个板卡
+[2026-03-25 22:00:09.060][INFO] 找到 0 个已安装的板卡
+[2026-03-25 22:00:09.060][INFO] 加载了 0 个平台，2 个端口
+[2026-03-25 22:02:37.080][INFO] 获取板卡列表...
+[2026-03-25 22:02:37.080][INFO] 获取已安装的平台列表...
+[2026-03-25 22:02:37.081][INFO] 获取已安装库列表...
+[2026-03-25 22:02:37.081][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:02:37.095][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:02:37.109][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:02:37.469][INFO] 找到 0 个已安装的平台
+[2026-03-25 22:02:37.470][INFO] 搜索平台（全部）...
+[2026-03-25 22:02:37.470][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core search --additional-urls https://arduino.esp8266.com/stable/package_esp8266com_index.json --format json
+[2026-03-25 22:02:37.485][INFO] 找到 0 个已安装的库
+[2026-03-25 22:02:37.486][INFO] 搜索库: (全部)...
+[2026-03-25 22:02:37.486][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search --format json
+[2026-03-25 22:02:38.439][INFO] 找到 0 个端口
+[2026-03-25 22:02:38.439][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:02:38.439][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:02:38.731][INFO] 找到 0 个已安装的板卡
+[2026-03-25 22:02:38.732][INFO] 加载了 0 个平台，0 个端口
+[2026-03-25 22:02:40.355][INFO] 获取已安装的平台列表...
+[2026-03-25 22:02:40.355][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:02:40.714][INFO] 找到 0 个已安装的平台
+[2026-03-25 22:02:40.715][INFO] 找到 37 个可用平台
+[2026-03-25 22:02:40.716][INFO] 加载了 37 个平台
+[2026-03-25 22:02:43.170][INFO] 获取已安装库列表...
+[2026-03-25 22:02:43.171][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:02:43.495][INFO] 找到 0 个已安装的库
+[2026-03-25 22:02:43.546][INFO] 搜索到 9106 个库
+[2026-03-25 22:02:43.552][INFO] 加载了 9106 个库
+[2026-03-25 22:02:55.798][INFO] 获取已安装的平台列表...
+[2026-03-25 22:02:55.798][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:02:56.141][INFO] 找到 0 个已安装的平台
+[2026-03-25 22:02:56.141][INFO] 搜索平台（全部）...
+[2026-03-25 22:02:56.141][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core search --additional-urls https://arduino.esp8266.com/stable/package_esp8266com_index.json --format json
+[2026-03-25 22:02:56.470][INFO] 获取已安装的平台列表...
+[2026-03-25 22:02:56.470][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:02:56.777][INFO] 找到 0 个已安装的平台
+[2026-03-25 22:02:56.778][INFO] 找到 37 个可用平台
+[2026-03-25 22:02:56.779][INFO] 加载了 37 个平台
+[2026-03-25 22:03:23.262][INFO] [BoardDiscovery] 端口移除: /dev/ttyUSB0
+[2026-03-25 22:03:23.263][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-25 22:03:23.263][INFO] 刷新板卡列表...
+[2026-03-25 22:03:23.263][INFO] 获取板卡列表...
+[2026-03-25 22:03:23.264][INFO] 获取板卡列表...
+[2026-03-25 22:03:23.265][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:03:23.287][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:03:24.582][INFO] 找到 1 个端口
+[2026-03-25 22:03:24.583][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:03:24.583][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:03:24.598][INFO] 找到 1 个端口
+[2026-03-25 22:03:24.598][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:03:24.598][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:03:24.908][INFO] 找到 0 个已安装的板卡
+[2026-03-25 22:03:24.908][INFO] 加载了 0 个平台，1 个端口
+[2026-03-25 22:03:24.909][INFO] 找到 0 个已安装的板卡
+[2026-03-25 22:03:24.909][INFO] 加载了 0 个平台，共 0 个板卡
+[2026-03-25 22:03:25.884][INFO] [BoardDiscovery] 端口添加: /dev/ttyUSB0 - Serial Port (USB)
+[2026-03-25 22:03:25.884][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-25 22:03:25.884][INFO] 刷新板卡列表...
+[2026-03-25 22:03:25.885][INFO] 获取板卡列表...
+[2026-03-25 22:03:25.885][INFO] 获取板卡列表...
+[2026-03-25 22:03:25.886][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:03:25.908][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:03:27.218][INFO] 找到 2 个端口
+[2026-03-25 22:03:27.218][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:03:27.219][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:03:27.238][INFO] 找到 2 个端口
+[2026-03-25 22:03:27.239][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:03:27.239][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:03:27.540][INFO] 找到 0 个已安装的板卡
+[2026-03-25 22:03:27.540][INFO] 加载了 0 个平台，共 0 个板卡
+[2026-03-25 22:03:27.545][INFO] 找到 0 个已安装的板卡
+[2026-03-25 22:03:27.545][INFO] 加载了 0 个平台，2 个端口
+[2026-03-25 22:03:41.041][INFO] 选择端口: /dev/ttyUSB0
+[2026-03-25 22:03:41.046][INFO] 已创建配置目录: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino
+[2026-03-25 22:03:41.047][INFO] 已保存项目配置: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/config.json
+[2026-03-25 22:03:41.047][INFO] 端口已更新: /dev/ttyUSB0
+[2026-03-25 22:04:00.640][INFO] 获取已安装的平台列表...
+[2026-03-25 22:04:00.641][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:04:00.965][INFO] 找到 0 个已安装的平台
+[2026-03-25 22:04:00.965][INFO] 搜索平台（全部）...
+[2026-03-25 22:04:00.965][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core search --additional-urls https://arduino.esp8266.com/stable/package_esp8266com_index.json --format json
+[2026-03-25 22:04:01.270][INFO] 获取已安装的平台列表...
+[2026-03-25 22:04:01.271][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:04:01.590][INFO] 找到 0 个已安装的平台
+[2026-03-25 22:04:01.591][INFO] 找到 37 个可用平台
+[2026-03-25 22:04:01.592][INFO] 加载了 37 个平台
+[2026-03-25 22:04:04.270][INFO] 获取已安装的平台列表...
+[2026-03-25 22:04:04.271][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:04:04.589][INFO] 找到 0 个已安装的平台
+[2026-03-25 22:04:04.590][INFO] 搜索平台: es...
+[2026-03-25 22:04:04.590][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core search es --additional-urls https://arduino.esp8266.com/stable/package_esp8266com_index.json --format json
+[2026-03-25 22:04:04.902][INFO] 获取已安装的平台列表...
+[2026-03-25 22:04:04.903][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:04:05.219][INFO] 找到 0 个已安装的平台
+[2026-03-25 22:04:05.220][INFO] 找到 17 个可用平台
+[2026-03-25 22:04:05.220][INFO] 加载了 17 个平台
+[2026-03-25 22:04:05.333][INFO] 获取已安装的平台列表...
+[2026-03-25 22:04:05.334][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:04:05.653][INFO] 找到 0 个已安装的平台
+[2026-03-25 22:04:05.654][INFO] 搜索平台: esp...
+[2026-03-25 22:04:05.654][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core search esp --additional-urls https://arduino.esp8266.com/stable/package_esp8266com_index.json --format json
+[2026-03-25 22:04:06.035][INFO] 获取已安装的平台列表...
+[2026-03-25 22:04:06.035][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:04:06.349][INFO] 找到 0 个已安装的平台
+[2026-03-25 22:04:06.349][INFO] 找到 4 个可用平台
+[2026-03-25 22:04:06.350][INFO] 加载了 4 个平台
+[2026-03-25 22:04:12.150][INFO] 获取已安装的平台列表...
+[2026-03-25 22:04:12.150][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:04:12.458][INFO] 找到 0 个已安装的平台
+[2026-03-25 22:04:12.459][INFO] 搜索平台: esp...
+[2026-03-25 22:04:12.460][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core search esp --additional-urls https://arduino.esp8266.com/stable/package_esp8266com_index.json --format json
+[2026-03-25 22:04:12.770][INFO] 获取已安装的平台列表...
+[2026-03-25 22:04:12.770][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:04:13.111][INFO] 找到 0 个已安装的平台
+[2026-03-25 22:04:13.111][INFO] 找到 4 个可用平台
+[2026-03-25 22:04:13.111][INFO] 加载了 4 个平台
+[2026-03-25 22:04:14.813][INFO] 获取已安装的平台列表...
+[2026-03-25 22:04:14.814][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:04:15.116][INFO] 找到 0 个已安装的平台
+[2026-03-25 22:04:15.116][INFO] 搜索平台: esp82...
+[2026-03-25 22:04:15.116][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core search esp82 --additional-urls https://arduino.esp8266.com/stable/package_esp8266com_index.json --format json
+[2026-03-25 22:04:15.434][INFO] 获取已安装的平台列表...
+[2026-03-25 22:04:15.435][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:04:15.778][INFO] 找到 0 个已安装的平台
+[2026-03-25 22:04:15.778][INFO] 找到 1 个可用平台
+[2026-03-25 22:04:15.779][INFO] 加载了 1 个平台
+[2026-03-25 22:04:18.179][INFO] 安装平台: esp8266:esp8266@3.1.2...
+[2026-03-25 22:04:18.181][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli config set network.connection_timeout 600s
+[2026-03-25 22:04:18.215][INFO] 已设置 CLI 配置: network.connection_timeout = 600s
+[2026-03-25 22:04:18.215][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core install esp8266:esp8266@3.1.2 --additional-urls https://arduino.esp8266.com/stable/package_esp8266com_index.json
+[2026-03-25 22:04:22.044][INFO] 平台 esp8266:esp8266@3.1.2 安装成功
+[2026-03-25 22:04:22.046][INFO] 平台 esp8266:esp8266 安装成功
+[2026-03-25 22:04:22.046][INFO] 获取已安装的平台列表...
+[2026-03-25 22:04:22.046][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:04:22.399][INFO] 找到 1 个已安装的平台
+[2026-03-25 22:04:22.405][INFO] 平台依赖文件已保存: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/arduino_platforms.txt
+[2026-03-25 22:04:22.405][INFO] 平台依赖记录已更新: esp8266:esp8266==3.1.2
+[2026-03-25 22:04:22.406][INFO] 获取已安装的平台列表...
+[2026-03-25 22:04:22.406][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:04:22.774][INFO] 找到 1 个已安装的平台
+[2026-03-25 22:04:22.775][INFO] 搜索平台: esp82...
+[2026-03-25 22:04:22.775][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core search esp82 --additional-urls https://arduino.esp8266.com/stable/package_esp8266com_index.json --format json
+[2026-03-25 22:04:23.127][INFO] 获取已安装的平台列表...
+[2026-03-25 22:04:23.128][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:04:23.491][INFO] 找到 1 个已安装的平台
+[2026-03-25 22:04:23.492][INFO] 找到 1 个可用平台
+[2026-03-25 22:04:23.492][INFO] 加载了 1 个平台
+[2026-03-25 22:04:23.493][INFO] 获取板卡列表...
+[2026-03-25 22:04:23.493][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:04:24.861][INFO] 找到 2 个端口
+[2026-03-25 22:04:24.861][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:04:24.861][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:04:25.216][INFO] 找到 38 个已安装的板卡
+[2026-03-25 22:04:25.216][INFO] 加载了 1 个平台，2 个端口
+[2026-03-25 22:04:29.516][INFO] 选择平台: esp8266:esp8266
+[2026-03-25 22:04:38.474][INFO] 获取板卡详情: esp8266:esp8266:nodemcuv2...
+[2026-03-25 22:04:38.475][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board details --fqbn esp8266:esp8266:nodemcuv2 --format json
+[2026-03-25 22:04:38.889][INFO] 板卡 NodeMCU 1.0 (ESP-12E Module) 有 14 个配置选项
+[2026-03-25 22:04:38.890][INFO] 板卡详情已缓存: /home/alfaugus/.config/Code/User/globalStorage/oakiot.vscode-arduino-cli/esp8266_esp8266_nodemcuv2.json
+[2026-03-25 22:04:38.890][INFO] 获取板卡详情成功: NodeMCU 1.0 (ESP-12E Module), 14 个配置选项
+[2026-03-25 22:04:38.890][INFO] 选择板卡: esp8266:esp8266:nodemcuv2
+[2026-03-25 22:04:38.891][INFO] 已保存项目配置: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/config.json
+[2026-03-25 22:04:38.907][INFO] 解析板卡 nodemcuv2: core=esp8266, variant=nodemcu
+[2026-03-25 22:04:38.908][INFO] 添加核心路径: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/data/packages/esp8266/hardware/esp8266/3.1.2/cores/esp8266
+[2026-03-25 22:04:38.908][INFO] 添加变体路径: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/data/packages/esp8266/hardware/esp8266/3.1.2/variants/nodemcu
+[2026-03-25 22:04:38.909][INFO] 添加平台库路径: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/data/packages/esp8266/hardware/esp8266/3.1.2/libraries
+[2026-03-25 22:04:38.913][INFO] 添加用户库路径: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/user/libraries
+[2026-03-25 22:04:38.927][INFO] 解析板卡 nodemcuv2: core=esp8266, variant=nodemcu
+[2026-03-25 22:04:38.928][INFO] 已生成 IntelliSense 配置: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.vscode/c_cpp_properties.json
+[2026-03-25 22:04:38.929][INFO] IntelliSense 配置已自动更新，板卡: esp8266:esp8266:nodemcuv2
+[2026-03-25 22:04:38.929][INFO] 板卡已更新: esp8266:esp8266:nodemcuv2
+[2026-03-25 22:04:44.271][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli compile --fqbn esp8266:esp8266:nodemcuv2 --verbose --build-path /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build --export-binaries /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:05:18.790][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli upload --fqbn esp8266:esp8266:nodemcuv2 -p /dev/ttyUSB0 --verbose --input-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:07:17.972][INFO] [SerialWebView] 加载保存的串口配置: {}
+[2026-03-25 22:07:17.977][INFO] [SerialService] 正在连接串口: /dev/ttyUSB0 @ 9600
+[2026-03-25 22:07:18.006][INFO] [SerialService] DTR=true, RTS=true
+[2026-03-25 22:07:18.007][INFO] [SerialService] 串口已连接: /dev/ttyUSB0
+[2026-03-25 22:07:18.008][INFO] [SerialWebView] 串口监视器已打开: /dev/ttyUSB0 @ 9600
+[2026-03-25 22:07:18.009][INFO] 串口监视器(WebView)已打开: /dev/ttyUSB0 @ 9600
+[2026-03-25 22:08:27.639][INFO] [SerialService] 串口已关闭
+[2026-03-25 22:08:27.640][INFO] [SerialService] 正在连接串口: /dev/ttyUSB0 @ 9600
+[2026-03-25 22:08:27.658][INFO] [SerialService] DTR=true, RTS=true
+[2026-03-25 22:08:27.658][INFO] [SerialService] 串口已连接: /dev/ttyUSB0
+[2026-03-25 22:08:29.093][INFO] [SerialService] 串口已关闭
+[2026-03-25 22:08:29.093][INFO] [SerialService] 正在连接串口: /dev/ttyUSB0 @ 9600
+[2026-03-25 22:08:29.112][INFO] [SerialService] DTR=true, RTS=true
+[2026-03-25 22:08:29.113][INFO] [SerialService] 串口已连接: /dev/ttyUSB0
+[2026-03-25 22:09:47.879][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-25 22:09:47.879][INFO] 板卡 NodeMCU 1.0 (ESP-12E Module) 有 14 个配置选项
+[2026-03-25 22:10:01.544][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-25 22:10:01.544][INFO] 已保存项目配置: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/config.json
+[2026-03-25 22:10:01.545][INFO] 板卡配置已更新: esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast
+[2026-03-25 22:10:11.167][INFO] [SerialService] 串口已关闭
+[2026-03-25 22:10:11.168][INFO] [BoardDiscovery] 端口移除: /dev/ttyUSB0
+[2026-03-25 22:10:11.168][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-25 22:10:11.168][INFO] 刷新板卡列表...
+[2026-03-25 22:10:11.168][INFO] 获取板卡列表...
+[2026-03-25 22:10:11.168][INFO] 获取板卡列表...
+[2026-03-25 22:10:11.169][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:10:11.183][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:10:12.555][INFO] 找到 1 个端口
+[2026-03-25 22:10:12.555][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:10:12.555][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:10:12.576][INFO] 找到 1 个端口
+[2026-03-25 22:10:12.576][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:10:12.576][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:10:12.980][INFO] 找到 38 个已安装的板卡
+[2026-03-25 22:10:12.980][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-25 22:10:12.992][INFO] 找到 38 个已安装的板卡
+[2026-03-25 22:10:12.992][INFO] 加载了 1 个平台，1 个端口
+[2026-03-25 22:10:12.992][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-25 22:10:32.654][INFO] [SerialWebView] 面板已关闭，串口连接已释放
+[2026-03-25 22:10:35.267][INFO] [SerialWebView] 加载保存的串口配置: {}
+[2026-03-25 22:10:35.268][INFO] [SerialService] 正在连接串口: /dev/ttyUSB0 @ 9600
+[2026-03-25 22:10:35.268][ERROR] [SerialService] 连接失败: Error: No such file or directory, cannot open /dev/ttyUSB0
+[2026-03-25 22:10:35.269][INFO] [SerialWebView] 串口监视器已打开: /dev/ttyUSB0 @ 9600
+[2026-03-25 22:10:35.269][INFO] 串口监视器(WebView)已打开: /dev/ttyUSB0 @ 9600
+[2026-03-25 22:10:40.704][INFO] [SerialService] 正在连接串口: /dev/ttyUSB0 @ 115200
+[2026-03-25 22:10:40.706][ERROR] [SerialService] 连接失败: Error: No such file or directory, cannot open /dev/ttyUSB0
+[2026-03-25 22:10:40.708][INFO] 已保存项目配置: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/config.json
+[2026-03-25 22:10:49.101][INFO] [BoardDiscovery] 端口添加: /dev/ttyUSB0 - Serial Port (USB)
+[2026-03-25 22:10:49.101][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-25 22:10:49.101][INFO] 刷新板卡列表...
+[2026-03-25 22:10:49.101][INFO] 获取板卡列表...
+[2026-03-25 22:10:49.102][INFO] 获取板卡列表...
+[2026-03-25 22:10:49.103][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:10:49.116][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:10:50.459][INFO] 找到 2 个端口
+[2026-03-25 22:10:50.460][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:10:50.460][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:10:50.488][INFO] 找到 2 个端口
+[2026-03-25 22:10:50.488][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:10:50.488][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:10:50.824][INFO] 找到 38 个已安装的板卡
+[2026-03-25 22:10:50.824][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-25 22:10:50.855][INFO] 找到 38 个已安装的板卡
+[2026-03-25 22:10:50.855][INFO] 加载了 1 个平台，2 个端口
+[2026-03-25 22:10:50.855][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-25 22:10:54.271][INFO] [SerialWebView] 面板已关闭，串口连接已释放
+[2026-03-25 22:10:57.640][INFO] [SerialWebView] 加载保存的串口配置: {"baudRate":115200}
+[2026-03-25 22:10:57.642][INFO] [SerialService] 正在连接串口: /dev/ttyUSB0 @ 115200
+[2026-03-25 22:10:57.668][INFO] [SerialService] DTR=true, RTS=true
+[2026-03-25 22:10:57.668][INFO] [SerialService] 串口已连接: /dev/ttyUSB0
+[2026-03-25 22:10:57.669][INFO] [SerialWebView] 串口监视器已打开: /dev/ttyUSB0 @ 115200
+[2026-03-25 22:10:57.670][INFO] 串口监视器(WebView)已打开: /dev/ttyUSB0 @ 9600
+[2026-03-25 22:11:44.973][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli compile --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast --verbose --build-path /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build --export-binaries /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:11:46.647][ERROR] /mnt/data/Projects/Arduino/MQTT-Client/MQTT-Client/MQTT-Client.ino:2:10: fatal error: PubSubClient.h: No such file or directory
+    2 | #include <PubSubClient.h>
+      |          ^~~~~~~~~~~~~~~~
+compilation terminated.
+Error during build: exit status 1
+
+[2026-03-25 22:12:19.996][INFO] [SerialWebView] 面板已关闭，串口连接已释放
+[2026-03-25 22:12:19.999][INFO] [SerialService] 串口已关闭
+[2026-03-25 22:12:43.798][INFO] 获取板卡列表...
+[2026-03-25 22:12:43.798][INFO] 获取已安装的平台列表...
+[2026-03-25 22:12:43.798][INFO] 获取已安装库列表...
+[2026-03-25 22:12:43.799][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:12:43.810][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:12:43.822][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:12:44.258][INFO] 找到 0 个已安装的库
+[2026-03-25 22:12:44.259][INFO] 搜索库: (全部)...
+[2026-03-25 22:12:44.259][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search --format json
+[2026-03-25 22:12:44.313][INFO] 找到 1 个已安装的平台
+[2026-03-25 22:12:44.314][INFO] 搜索平台: esp82...
+[2026-03-25 22:12:44.314][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core search esp82 --additional-urls https://arduino.esp8266.com/stable/package_esp8266com_index.json --format json
+[2026-03-25 22:12:44.741][INFO] 获取已安装的平台列表...
+[2026-03-25 22:12:44.742][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:12:45.115][INFO] 找到 1 个已安装的平台
+[2026-03-25 22:12:45.115][INFO] 找到 1 个可用平台
+[2026-03-25 22:12:45.115][INFO] 加载了 1 个平台
+[2026-03-25 22:12:45.267][INFO] 找到 2 个端口
+[2026-03-25 22:12:45.267][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:12:45.267][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:12:45.637][INFO] 找到 38 个已安装的板卡
+[2026-03-25 22:12:45.637][INFO] 加载了 1 个平台，2 个端口
+[2026-03-25 22:12:45.637][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-25 22:12:46.481][INFO] 获取已安装库列表...
+[2026-03-25 22:12:46.481][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:12:46.868][INFO] 找到 0 个已安装的库
+[2026-03-25 22:12:46.931][INFO] 搜索到 9106 个库
+[2026-03-25 22:12:46.940][INFO] 加载了 9106 个库
+[2026-03-25 22:13:04.926][INFO] 获取已安装库列表...
+[2026-03-25 22:13:04.927][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:13:05.310][INFO] 找到 0 个已安装的库
+[2026-03-25 22:13:05.310][INFO] 搜索库: po...
+[2026-03-25 22:13:05.310][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search po --format json
+[2026-03-25 22:13:06.601][INFO] 获取已安装库列表...
+[2026-03-25 22:13:06.601][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:13:06.992][INFO] 找到 0 个已安装的库
+[2026-03-25 22:13:07.015][INFO] 搜索到 3370 个库
+[2026-03-25 22:13:07.019][INFO] 加载了 3370 个库
+[2026-03-25 22:13:09.126][INFO] 获取已安装库列表...
+[2026-03-25 22:13:09.126][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:13:09.486][INFO] 找到 0 个已安装的库
+[2026-03-25 22:13:09.487][INFO] 搜索库: ub...
+[2026-03-25 22:13:09.487][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search ub --format json
+[2026-03-25 22:13:10.099][INFO] 获取已安装库列表...
+[2026-03-25 22:13:10.099][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:13:10.438][INFO] 找到 0 个已安装的库
+[2026-03-25 22:13:10.445][INFO] 搜索到 746 个库
+[2026-03-25 22:13:10.446][INFO] 加载了 746 个库
+[2026-03-25 22:13:10.466][INFO] 获取已安装库列表...
+[2026-03-25 22:13:10.466][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:13:10.817][INFO] 找到 0 个已安装的库
+[2026-03-25 22:13:10.818][INFO] 搜索库: (全部)...
+[2026-03-25 22:13:10.818][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search --format json
+[2026-03-25 22:13:12.924][INFO] 获取已安装库列表...
+[2026-03-25 22:13:12.924][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:13:13.309][INFO] 找到 0 个已安装的库
+[2026-03-25 22:13:13.381][INFO] 搜索到 9106 个库
+[2026-03-25 22:13:13.389][INFO] 加载了 9106 个库
+[2026-03-25 22:13:17.502][INFO] 获取已安装库列表...
+[2026-03-25 22:13:17.502][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:13:17.869][INFO] 找到 0 个已安装的库
+[2026-03-25 22:13:17.869][INFO] 搜索库: (全部)...
+[2026-03-25 22:13:17.870][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search --format json
+[2026-03-25 22:13:19.902][INFO] 获取已安装库列表...
+[2026-03-25 22:13:19.903][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:13:20.236][INFO] 找到 0 个已安装的库
+[2026-03-25 22:13:20.289][INFO] 搜索到 9106 个库
+[2026-03-25 22:13:20.296][INFO] 加载了 9106 个库
+[2026-03-25 22:13:24.829][INFO] 获取已安装库列表...
+[2026-03-25 22:13:24.830][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:13:25.174][INFO] 找到 0 个已安装的库
+[2026-03-25 22:13:25.175][INFO] 搜索库: pubsub...
+[2026-03-25 22:13:25.175][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search pubsub --format json
+[2026-03-25 22:13:25.641][INFO] 获取已安装库列表...
+[2026-03-25 22:13:25.641][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:13:26.014][INFO] 找到 0 个已安装的库
+[2026-03-25 22:13:26.015][INFO] 搜索到 21 个库
+[2026-03-25 22:13:26.015][INFO] 加载了 21 个库
+[2026-03-25 22:13:56.741][INFO] 获取已安装库列表...
+[2026-03-25 22:13:56.742][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:13:57.090][INFO] 找到 0 个已安装的库
+[2026-03-25 22:13:57.091][INFO] 搜索库: pubsub...
+[2026-03-25 22:13:57.091][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search pubsub --format json
+[2026-03-25 22:13:57.615][INFO] 获取已安装库列表...
+[2026-03-25 22:13:57.616][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:13:58.021][INFO] 找到 0 个已安装的库
+[2026-03-25 22:13:58.021][INFO] 搜索到 21 个库
+[2026-03-25 22:13:58.021][INFO] 加载了 21 个库
+[2026-03-25 22:14:14.920][INFO] 安装库: MQTTPubSubClient@0.3.2...
+[2026-03-25 22:14:14.921][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib install MQTTPubSubClient@0.3.2
+[2026-03-25 22:14:21.184][INFO] 库 MQTTPubSubClient@0.3.2 安装成功
+[2026-03-25 22:14:21.187][INFO] 库 MQTTPubSubClient 安装成功
+[2026-03-25 22:14:21.187][INFO] 获取已安装库列表...
+[2026-03-25 22:14:21.188][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:14:21.589][INFO] 找到 3 个已安装的库
+[2026-03-25 22:14:21.595][INFO] 库依赖文件已保存: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/arduino_libraries.txt
+[2026-03-25 22:14:21.595][INFO] 库依赖记录已更新: MQTTPubSubClient==0.3.2
+[2026-03-25 22:14:21.596][INFO] 获取已安装库列表...
+[2026-03-25 22:14:21.596][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:14:22.002][INFO] 找到 3 个已安装的库
+[2026-03-25 22:14:22.003][INFO] 搜索库: pubsub...
+[2026-03-25 22:14:22.003][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search pubsub --format json
+[2026-03-25 22:14:22.457][INFO] 获取已安装库列表...
+[2026-03-25 22:14:22.457][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:14:22.787][INFO] 找到 3 个已安装的库
+[2026-03-25 22:14:22.788][INFO] 搜索到 21 个库
+[2026-03-25 22:14:22.788][INFO] 加载了 21 个库
+[2026-03-25 22:14:29.289][INFO] 安装库: PubSubClient@2.8.0...
+[2026-03-25 22:14:29.290][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib install PubSubClient@2.8.0
+[2026-03-25 22:14:30.105][INFO] 库 PubSubClient@2.8.0 安装成功
+[2026-03-25 22:14:30.108][INFO] 库 PubSubClient 安装成功
+[2026-03-25 22:14:30.108][INFO] 获取已安装库列表...
+[2026-03-25 22:14:30.108][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:14:30.473][INFO] 找到 4 个已安装的库
+[2026-03-25 22:14:30.475][INFO] 库依赖文件已保存: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/arduino_libraries.txt
+[2026-03-25 22:14:30.475][INFO] 库依赖记录已更新: PubSubClient==2.8
+[2026-03-25 22:14:30.476][INFO] 获取已安装库列表...
+[2026-03-25 22:14:30.476][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:14:30.858][INFO] 找到 4 个已安装的库
+[2026-03-25 22:14:30.858][INFO] 搜索库: pubsub...
+[2026-03-25 22:14:30.859][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search pubsub --format json
+[2026-03-25 22:14:31.328][INFO] 获取已安装库列表...
+[2026-03-25 22:14:31.328][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:14:31.672][INFO] 找到 4 个已安装的库
+[2026-03-25 22:14:31.673][INFO] 搜索到 21 个库
+[2026-03-25 22:14:31.673][INFO] 加载了 21 个库
+[2026-03-25 22:14:36.106][INFO] 卸载库: MQTTPubSubClient...
+[2026-03-25 22:14:36.107][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib uninstall MQTTPubSubClient
+[2026-03-25 22:14:36.567][INFO] 库 MQTTPubSubClient 卸载成功
+[2026-03-25 22:14:36.569][INFO] 库 MQTTPubSubClient 已卸载
+[2026-03-25 22:14:36.570][INFO] 库依赖文件已保存: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/arduino_libraries.txt
+[2026-03-25 22:14:36.570][INFO] 库依赖记录已移除: MQTTPubSubClient
+[2026-03-25 22:14:36.571][INFO] 获取已安装库列表...
+[2026-03-25 22:14:36.571][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:14:36.941][INFO] 找到 3 个已安装的库
+[2026-03-25 22:14:36.941][INFO] 搜索库: pubsub...
+[2026-03-25 22:14:36.942][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search pubsub --format json
+[2026-03-25 22:14:37.409][INFO] 获取已安装库列表...
+[2026-03-25 22:14:37.409][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:14:37.793][INFO] 找到 3 个已安装的库
+[2026-03-25 22:14:37.793][INFO] 搜索到 21 个库
+[2026-03-25 22:14:37.794][INFO] 加载了 21 个库
+[2026-03-25 22:14:39.324][INFO] 安装库: PubSubClient...
+[2026-03-25 22:14:39.325][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib install PubSubClient
+[2026-03-25 22:14:40.124][INFO] 库 PubSubClient 安装成功
+[2026-03-25 22:14:40.126][INFO] 库 PubSubClient 更新成功
+[2026-03-25 22:14:40.127][INFO] 获取已安装库列表...
+[2026-03-25 22:14:40.127][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:14:40.500][INFO] 找到 3 个已安装的库
+[2026-03-25 22:14:40.500][INFO] 搜索库: pubsub...
+[2026-03-25 22:14:40.501][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search pubsub --format json
+[2026-03-25 22:14:40.949][INFO] 获取已安装库列表...
+[2026-03-25 22:14:40.949][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:14:41.323][INFO] 找到 3 个已安装的库
+[2026-03-25 22:14:41.323][INFO] 搜索到 21 个库
+[2026-03-25 22:14:41.324][INFO] 加载了 21 个库
+[2026-03-25 22:14:44.538][INFO] 安装库: PubSubClient...
+[2026-03-25 22:14:44.539][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib install PubSubClient
+[2026-03-25 22:14:45.390][INFO] 库 PubSubClient 安装成功
+[2026-03-25 22:14:45.392][INFO] 库 PubSubClient 更新成功
+[2026-03-25 22:14:45.392][INFO] 获取已安装库列表...
+[2026-03-25 22:14:45.393][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:14:45.782][INFO] 找到 3 个已安装的库
+[2026-03-25 22:14:45.782][INFO] 搜索库: pubsub...
+[2026-03-25 22:14:45.783][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search pubsub --format json
+[2026-03-25 22:14:46.247][INFO] 获取已安装库列表...
+[2026-03-25 22:14:46.248][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:14:46.594][INFO] 找到 3 个已安装的库
+[2026-03-25 22:14:46.595][INFO] 搜索到 21 个库
+[2026-03-25 22:14:46.595][INFO] 加载了 21 个库
+[2026-03-25 22:14:56.261][INFO] 获取已安装库列表...
+[2026-03-25 22:14:56.262][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:14:56.627][INFO] 找到 3 个已安装的库
+[2026-03-25 22:14:56.627][INFO] 搜索库: arduinoi...
+[2026-03-25 22:14:56.627][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search arduinoi --format json
+[2026-03-25 22:14:57.120][INFO] 获取已安装库列表...
+[2026-03-25 22:14:57.120][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:14:57.473][INFO] 找到 3 个已安装的库
+[2026-03-25 22:14:57.474][INFO] 搜索到 10 个库
+[2026-03-25 22:14:57.474][INFO] 加载了 10 个库
+[2026-03-25 22:14:58.958][INFO] 获取已安装库列表...
+[2026-03-25 22:14:58.959][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:14:59.341][INFO] 找到 3 个已安装的库
+[2026-03-25 22:14:59.341][INFO] 搜索库: arduinojson...
+[2026-03-25 22:14:59.341][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search arduinojson --format json
+[2026-03-25 22:14:59.886][INFO] 获取已安装库列表...
+[2026-03-25 22:14:59.886][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:15:00.283][INFO] 找到 3 个已安装的库
+[2026-03-25 22:15:00.284][INFO] 搜索到 25 个库
+[2026-03-25 22:15:00.284][INFO] 加载了 25 个库
+[2026-03-25 22:15:05.127][INFO] 安装库: ArduinoJson@7.4.3...
+[2026-03-25 22:15:05.128][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib install ArduinoJson@7.4.3
+[2026-03-25 22:15:06.009][INFO] 库 ArduinoJson@7.4.3 安装成功
+[2026-03-25 22:15:06.012][INFO] 库 ArduinoJson 安装成功
+[2026-03-25 22:15:06.012][INFO] 获取已安装库列表...
+[2026-03-25 22:15:06.012][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:15:06.337][INFO] 找到 4 个已安装的库
+[2026-03-25 22:15:06.339][INFO] 库依赖文件已保存: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/arduino_libraries.txt
+[2026-03-25 22:15:06.339][INFO] 库依赖记录已更新: ArduinoJson==7.4.3
+[2026-03-25 22:15:06.340][INFO] 获取已安装库列表...
+[2026-03-25 22:15:06.341][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:15:06.696][INFO] 找到 4 个已安装的库
+[2026-03-25 22:15:06.696][INFO] 搜索库: arduinojson...
+[2026-03-25 22:15:06.698][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search arduinojson --format json
+[2026-03-25 22:15:07.166][INFO] 获取已安装库列表...
+[2026-03-25 22:15:07.166][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:15:07.518][INFO] 找到 4 个已安装的库
+[2026-03-25 22:15:07.518][INFO] 搜索到 25 个库
+[2026-03-25 22:15:07.518][INFO] 加载了 25 个库
+[2026-03-25 22:15:10.967][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli compile --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast --verbose --build-path /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build --export-binaries /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:16:31.111][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli upload --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast -p /dev/ttyUSB0 --verbose --input-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:16:46.033][INFO] [SerialWebView] 加载保存的串口配置: {"baudRate":115200}
+[2026-03-25 22:16:46.036][INFO] [SerialService] 正在连接串口: /dev/ttyUSB0 @ 115200
+[2026-03-25 22:16:46.044][INFO] [SerialService] DTR=true, RTS=true
+[2026-03-25 22:16:46.044][INFO] [SerialService] 串口已连接: /dev/ttyUSB0
+[2026-03-25 22:16:46.046][INFO] [SerialWebView] 串口监视器已打开: /dev/ttyUSB0 @ 115200
+[2026-03-25 22:16:46.047][INFO] 串口监视器(WebView)已打开: /dev/ttyUSB0 @ 9600
+[2026-03-25 22:18:44.429][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli compile --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast --verbose --build-path /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build --export-binaries /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:18:48.219][INFO] [SerialWebView] 面板已关闭，串口连接已释放
+[2026-03-25 22:18:48.221][INFO] [SerialService] 串口已关闭
+[2026-03-25 22:18:53.844][INFO] 获取板卡列表...
+[2026-03-25 22:18:53.844][INFO] 获取已安装的平台列表...
+[2026-03-25 22:18:53.845][INFO] 获取已安装库列表...
+[2026-03-25 22:18:53.845][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:18:53.863][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:18:53.877][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:18:54.326][INFO] 找到 4 个已安装的库
+[2026-03-25 22:18:54.326][INFO] 搜索库: arduinojson...
+[2026-03-25 22:18:54.327][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search arduinojson --format json
+[2026-03-25 22:18:54.345][INFO] 找到 1 个已安装的平台
+[2026-03-25 22:18:54.346][INFO] 搜索平台: esp82...
+[2026-03-25 22:18:54.346][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core search esp82 --additional-urls https://arduino.esp8266.com/stable/package_esp8266com_index.json --format json
+[2026-03-25 22:18:54.732][INFO] 获取已安装的平台列表...
+[2026-03-25 22:18:54.732][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:18:54.835][INFO] 获取已安装库列表...
+[2026-03-25 22:18:54.835][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:18:55.106][INFO] 找到 1 个已安装的平台
+[2026-03-25 22:18:55.106][INFO] 找到 1 个可用平台
+[2026-03-25 22:18:55.106][INFO] 加载了 1 个平台
+[2026-03-25 22:18:55.204][INFO] 找到 4 个已安装的库
+[2026-03-25 22:18:55.205][INFO] 搜索到 25 个库
+[2026-03-25 22:18:55.205][INFO] 加载了 25 个库
+[2026-03-25 22:18:55.333][INFO] 找到 2 个端口
+[2026-03-25 22:18:55.333][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:18:55.333][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:18:55.682][INFO] 找到 38 个已安装的板卡
+[2026-03-25 22:18:55.682][INFO] 加载了 1 个平台，2 个端口
+[2026-03-25 22:18:55.683][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-25 22:19:02.836][INFO] 语言设置已更改为: en
+[2026-03-25 22:19:36.016][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli upload --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast -p /dev/ttyUSB0 --verbose --input-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:22:48.152][INFO] [SerialWebView] 加载保存的串口配置: {"baudRate":115200}
+[2026-03-25 22:22:48.154][INFO] [SerialService] 正在连接串口: /dev/ttyUSB0 @ 115200
+[2026-03-25 22:22:48.172][INFO] [SerialService] DTR=true, RTS=true
+[2026-03-25 22:22:48.173][INFO] [SerialService] 串口已连接: /dev/ttyUSB0
+[2026-03-25 22:22:48.174][INFO] [SerialWebView] 串口监视器已打开: /dev/ttyUSB0 @ 115200
+[2026-03-25 22:22:48.174][INFO] 串口监视器(WebView)已打开: /dev/ttyUSB0 @ 9600
+[2026-03-25 22:24:02.922][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli compile --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast --verbose --build-path /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build --export-binaries /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:24:09.659][INFO] Build & Upload: 编译成功，开始上传
+[2026-03-25 22:24:09.662][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli upload --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast -p /dev/ttyUSB0 --verbose --input-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:29:07.517][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli compile --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast --verbose --build-path /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build --export-binaries /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:29:14.643][INFO] Build & Upload: 编译成功，开始上传
+[2026-03-25 22:29:14.647][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli upload --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast -p /dev/ttyUSB0 --verbose --input-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:41:59.526][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli compile --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast --verbose --build-path /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build --export-binaries /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:42:06.380][INFO] Build & Upload: 编译成功，开始上传
+[2026-03-25 22:42:06.382][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli upload --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast -p /dev/ttyUSB0 --verbose --input-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:43:45.268][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli compile --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast --verbose --build-path /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build --export-binaries /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:43:52.225][INFO] Build & Upload: 编译成功，开始上传
+[2026-03-25 22:43:52.228][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli upload --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast -p /dev/ttyUSB0 --verbose --input-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:44:30.563][INFO] [SerialWebView] 面板已关闭，串口连接已释放
+[2026-03-25 22:44:30.576][INFO] [SerialService] 串口已关闭
+[2026-03-25 22:44:35.578][INFO] Arduino CLI 插件正在停用...
+[2026-03-25 22:44:35.579][INFO] 串口监视器(Terminal)已释放
+[2026-03-25 22:44:35.579][INFO] 串口监视器(WebView)已释放
+[2026-03-25 22:44:35.579][INFO] [BoardDiscovery] 释放资源...
+[2026-03-25 22:44:35.579][INFO] [BoardDiscovery] 停止板卡发现监听
+[2026-03-25 22:44:35.580][INFO] [BoardDiscovery] 终止进程树，PID: 86394
+[2026-03-25 22:44:35.580][INFO] [BoardDiscovery] 资源已释放
+[2026-03-25 22:44:35.580][INFO] Arduino Extension 关闭
+──────────────────────────────────────────────────────────────────────
+
+======================================================================
+[2026-03-25 22:44:41.429] Arduino Extension 启动 (v0.2.1)
+  平台: linux x64
+  VS Code: 1.113.0
+  Node: v22.22.1
+======================================================================
+[2026-03-25 22:44:41.431][INFO] 板卡缓存目录: /home/alfaugus/.config/Code/User/globalStorage/oakiot.vscode-arduino-cli
+[2026-03-25 22:44:41.431][INFO] [BoardListHistory] 已初始化，加载了 0 个板卡记录，0 个端口记录
+[2026-03-25 22:44:41.433][INFO] [BuildOutputWebview] 编译日志缓存路径: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.vscode/build-output.log
+[2026-03-25 22:44:41.434][INFO] 刷新板卡列表...
+[2026-03-25 22:44:41.434][INFO] 获取板卡列表...
+[2026-03-25 22:44:41.435][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-25 22:44:41.445][INFO] 刷新板卡管理器...
+[2026-03-25 22:44:41.446][INFO] 获取已安装的平台列表...
+[2026-03-25 22:44:41.446][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-25 22:44:41.455][INFO] 获取已安装库列表...
+[2026-03-25 22:44:41.455][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-25 22:44:41.471][INFO] 已注册调试命令
+[2026-03-25 22:44:41.472][INFO] 正在检测 Arduino CLI...
+[2026-03-25 22:44:41.473][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-25 22:44:41.480][INFO] Arduino CLI 插件激活完成
+[2026-03-25 22:44:41.486][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-25 22:44:41.487][INFO] 使用全局共享下载目录: /home/alfaugus/.arduino-cli-shared/downloads
+[2026-03-25 22:44:41.488][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:44:41.498][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-25 22:44:41.498][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:44:41.509][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-25 22:44:41.509][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:44:41.525][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-25 22:44:41.526][INFO] Arduino CLI 已就绪: arduino-cli
+[2026-03-25 22:44:41.526][INFO] 版本: 1.4.1
+[2026-03-25 22:44:41.526][INFO] 刷新板卡列表...
+[2026-03-25 22:44:41.526][INFO] 获取板卡列表...
+[2026-03-25 22:44:41.528][INFO] 获取板卡列表...
+[2026-03-25 22:44:41.529][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:44:41.542][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:44:41.568][INFO] [BoardDiscovery] 启动板卡实时发现...
+[2026-03-25 22:44:41.580][INFO] [BoardDiscovery] 监听进程已启动
+[2026-03-25 22:44:41.582][INFO] 启动时自动更新 Library Index...
+[2026-03-25 22:44:41.583][INFO] 已加载项目配置: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/config.json
+[2026-03-25 22:44:41.584][INFO] 已加载项目配置: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/config.json
+[2026-03-25 22:44:41.586][INFO] 从文件缓存获取板卡详情: esp8266:esp8266:nodemcuv2 (14 个选项)
+[2026-03-25 22:44:41.586][INFO] 从项目配置加载板卡: esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast
+[2026-03-25 22:44:41.620][INFO] 从项目配置加载端口: /dev/ttyUSB0
+[2026-03-25 22:44:42.367][INFO] 找到 1 个已安装的平台
+[2026-03-25 22:44:42.472][INFO] [BoardDiscovery] 端口添加: /dev/ttyS0 - Serial Port
+[2026-03-25 22:44:42.472][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-25 22:44:42.473][INFO] 刷新板卡列表...
+[2026-03-25 22:44:42.473][INFO] 获取板卡列表...
+[2026-03-25 22:44:42.473][INFO] [BoardDiscovery] 端口添加: /dev/ttyUSB0 - Serial Port (USB)
+[2026-03-25 22:44:42.474][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-25 22:44:42.474][INFO] 刷新板卡列表...
+[2026-03-25 22:44:42.474][INFO] 获取板卡列表...
+[2026-03-25 22:44:42.474][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:44:42.489][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:44:42.503][INFO] 找到 4 个已安装的库
+[2026-03-25 22:44:43.593][INFO] 找到 0 个端口
+[2026-03-25 22:44:43.593][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:44:43.594][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:44:43.604][INFO] 找到 2 个端口
+[2026-03-25 22:44:43.604][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:44:43.604][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:44:43.613][INFO] 找到 2 个端口
+[2026-03-25 22:44:43.614][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:44:43.614][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:44:44.029][INFO] 找到 2 个端口
+[2026-03-25 22:44:44.030][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:44:44.030][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:44:44.048][INFO] 找到 2 个端口
+[2026-03-25 22:44:44.048][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:44:44.048][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:44:44.911][INFO] 找到 38 个已安装的板卡
+[2026-03-25 22:44:44.911][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-25 22:44:44.912][INFO] 找到 38 个已安装的板卡
+[2026-03-25 22:44:44.913][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-25 22:44:44.914][INFO] 找到 38 个已安装的板卡
+[2026-03-25 22:44:44.915][INFO] 加载了 1 个平台，0 个端口
+[2026-03-25 22:44:44.915][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-25 22:44:45.066][INFO] 找到 38 个已安装的板卡
+[2026-03-25 22:44:45.067][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-25 22:44:45.068][INFO] 找到 38 个已安装的板卡
+[2026-03-25 22:44:45.068][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-25 22:44:48.329][INFO] 获取板卡列表...
+[2026-03-25 22:44:48.330][INFO] 获取已安装的平台列表...
+[2026-03-25 22:44:48.331][INFO] 获取已安装库列表...
+[2026-03-25 22:44:48.331][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-25 22:44:48.343][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:44:48.357][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:44:48.864][INFO] 找到 4 个已安装的库
+[2026-03-25 22:44:48.865][INFO] 搜索库: (全部)...
+[2026-03-25 22:44:48.865][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search --format json
+[2026-03-25 22:44:48.876][INFO] 找到 1 个已安装的平台
+[2026-03-25 22:44:48.877][INFO] 搜索平台（全部）...
+[2026-03-25 22:44:48.877][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core search --additional-urls https://arduino.esp8266.com/stable/package_esp8266com_index.json --format json
+[2026-03-25 22:44:49.314][INFO] 获取已安装的平台列表...
+[2026-03-25 22:44:49.314][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-25 22:44:49.765][INFO] 找到 1 个已安装的平台
+[2026-03-25 22:44:49.766][INFO] 找到 37 个可用平台
+[2026-03-25 22:44:49.767][INFO] 加载了 37 个平台
+[2026-03-25 22:44:49.821][INFO] 找到 2 个端口
+[2026-03-25 22:44:49.821][INFO] 获取所有已安装的板卡...
+[2026-03-25 22:44:49.822][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-25 22:44:50.301][INFO] 找到 38 个已安装的板卡
+[2026-03-25 22:44:50.301][INFO] 加载了 1 个平台，2 个端口
+[2026-03-25 22:44:50.302][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-25 22:44:54.473][INFO] 获取已安装库列表...
+[2026-03-25 22:44:54.474][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-25 22:44:54.828][INFO] 找到 4 个已安装的库
+[2026-03-25 22:44:54.873][INFO] 搜索到 9106 个库
+[2026-03-25 22:44:54.883][INFO] 加载了 9106 个库
+[2026-03-25 22:45:05.399][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli compile --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast --verbose --build-path /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build --export-binaries /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:45:17.816][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli upload --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast -p /dev/ttyUSB0 --verbose --input-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-25 22:45:24.612][INFO] [SerialWebView] 加载保存的串口配置: {"baudRate":115200}
+[2026-03-25 22:45:24.616][INFO] [SerialService] 正在连接串口: /dev/ttyUSB0 @ 115200
+[2026-03-25 22:45:24.626][INFO] [SerialService] DTR=true, RTS=true
+[2026-03-25 22:45:24.626][INFO] [SerialService] 串口已连接: /dev/ttyUSB0
+[2026-03-25 22:45:24.627][INFO] [SerialWebView] 串口监视器已打开: /dev/ttyUSB0 @ 115200
+[2026-03-25 22:45:24.628][INFO] 串口监视器(WebView)已打开: /dev/ttyUSB0 @ 9600
+[2026-03-25 22:55:17.998][INFO] Arduino CLI 插件正在停用...
+[2026-03-25 22:55:17.999][INFO] 串口监视器(Terminal)已释放
+[2026-03-25 22:55:17.999][INFO] 串口监视器(WebView)已释放
+[2026-03-25 22:55:17.999][INFO] [BoardDiscovery] 释放资源...
+[2026-03-25 22:55:18.000][INFO] [BoardDiscovery] 停止板卡发现监听
+[2026-03-25 22:55:18.000][INFO] [BoardDiscovery] 终止进程树，PID: 131376
+[2026-03-25 22:55:18.000][INFO] [BoardDiscovery] 资源已释放
+[2026-03-25 22:55:18.000][INFO] Arduino Extension 关闭
+──────────────────────────────────────────────────────────────────────
+[2026-03-25 22:55:18.019][FATAL] [Global] 未捕获的异常: Channel has been closed
+  Stack: Error: Channel has been closed
+	at i (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:508:3935)
+	at Object.info (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:508:4305)
+	at WT.info (/opt/visual-studio-code/resources/app/extensions/json-language-features/client/dist/node/jsonClientMain.js:14:709)
+	at ChildProcess.<anonymous> (/opt/visual-studio-code/resources/app/extensions/json-language-features/client/dist/node/jsonClientMain.js:19:48759)
+	at ChildProcess.emit (node:events:519:28)
+	at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+	at Process.callbackTrampoline (node:internal/async_hooks:130:17)
+
+======================================================================
+[2026-03-26 13:21:04.778] Arduino Extension 启动 (v0.2.1)
+  平台: linux x64
+  VS Code: 1.113.0
+  Node: v22.22.1
+======================================================================
+[2026-03-26 13:21:04.780][INFO] 板卡缓存目录: /home/alfaugus/.config/Code/User/globalStorage/oakiot.vscode-arduino-cli
+[2026-03-26 13:21:04.780][INFO] [BoardListHistory] 已初始化，加载了 0 个板卡记录，0 个端口记录
+[2026-03-26 13:21:04.782][INFO] [BuildOutputWebview] 编译日志缓存路径: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.vscode/build-output.log
+[2026-03-26 13:21:04.783][INFO] 刷新板卡列表...
+[2026-03-26 13:21:04.783][INFO] 获取板卡列表...
+[2026-03-26 13:21:04.784][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-26 13:21:04.796][INFO] 刷新板卡管理器...
+[2026-03-26 13:21:04.797][INFO] 获取已安装的平台列表...
+[2026-03-26 13:21:04.798][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-26 13:21:04.807][INFO] 获取已安装库列表...
+[2026-03-26 13:21:04.807][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-26 13:21:04.824][INFO] 已注册调试命令
+[2026-03-26 13:21:04.825][INFO] 正在检测 Arduino CLI...
+[2026-03-26 13:21:04.827][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-26 13:21:04.835][INFO] Arduino CLI 插件激活完成
+[2026-03-26 13:21:05.574][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-26 13:21:05.574][INFO] 使用全局共享下载目录: /home/alfaugus/.arduino-cli-shared/downloads
+[2026-03-26 13:21:05.579][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 13:21:05.590][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-26 13:21:05.591][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-26 13:21:05.601][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-26 13:21:05.601][INFO] Arduino CLI 已就绪: arduino-cli
+[2026-03-26 13:21:05.602][INFO] 版本: 1.4.1
+[2026-03-26 13:21:05.602][INFO] 刷新板卡列表...
+[2026-03-26 13:21:05.602][INFO] 获取板卡列表...
+[2026-03-26 13:21:05.603][INFO] 获取板卡列表...
+[2026-03-26 13:21:05.604][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 13:21:05.617][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 13:21:05.630][INFO] [BoardDiscovery] 启动板卡实时发现...
+[2026-03-26 13:21:05.642][INFO] [BoardDiscovery] 监听进程已启动
+[2026-03-26 13:21:05.642][INFO] 启动时自动更新 Library Index...
+[2026-03-26 13:21:05.644][INFO] 已加载项目配置: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/config.json
+[2026-03-26 13:21:05.644][INFO] 已加载项目配置: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/config.json
+[2026-03-26 13:21:05.647][INFO] 从文件缓存获取板卡详情: esp8266:esp8266:nodemcuv2 (14 个选项)
+[2026-03-26 13:21:05.647][INFO] 从项目配置加载板卡: esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast
+[2026-03-26 13:21:05.655][INFO] 从项目配置加载端口: /dev/ttyUSB0
+[2026-03-26 13:21:05.657][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-26 13:21:05.657][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-26 13:21:06.776][INFO] 找到 1 个已安装的平台
+[2026-03-26 13:21:06.777][INFO] 找到 4 个已安装的库
+[2026-03-26 13:21:07.375][INFO] [BoardDiscovery] 端口添加: /dev/ttyS0 - Serial Port
+[2026-03-26 13:21:07.375][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-26 13:21:07.375][INFO] 刷新板卡列表...
+[2026-03-26 13:21:07.375][INFO] 获取板卡列表...
+[2026-03-26 13:21:07.376][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 13:21:07.928][INFO] 找到 1 个端口
+[2026-03-26 13:21:07.928][INFO] 获取所有已安装的板卡...
+[2026-03-26 13:21:07.928][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 13:21:07.939][INFO] 找到 1 个端口
+[2026-03-26 13:21:07.939][INFO] 获取所有已安装的板卡...
+[2026-03-26 13:21:07.939][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 13:21:07.950][INFO] 找到 1 个端口
+[2026-03-26 13:21:07.950][INFO] 获取所有已安装的板卡...
+[2026-03-26 13:21:07.951][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 13:21:08.932][INFO] 找到 1 个端口
+[2026-03-26 13:21:08.932][INFO] 获取所有已安装的板卡...
+[2026-03-26 13:21:08.933][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 13:21:08.945][INFO] 找到 38 个已安装的板卡
+[2026-03-26 13:21:08.945][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-26 13:21:08.946][INFO] 找到 38 个已安装的板卡
+[2026-03-26 13:21:08.947][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-26 13:21:08.948][INFO] 找到 38 个已安装的板卡
+[2026-03-26 13:21:08.949][INFO] 加载了 1 个平台，1 个端口
+[2026-03-26 13:21:08.949][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-26 13:21:09.515][INFO] 找到 38 个已安装的板卡
+[2026-03-26 13:21:09.516][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-26 17:13:10.891][INFO] [BoardDiscovery] 端口添加: /dev/ttyUSB0 - Serial Port (USB)
+[2026-03-26 17:13:10.891][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-26 17:13:10.891][INFO] 刷新板卡列表...
+[2026-03-26 17:13:10.891][INFO] 获取板卡列表...
+[2026-03-26 17:13:10.891][INFO] 获取板卡列表...
+[2026-03-26 17:13:10.892][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 17:13:10.903][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 17:13:12.232][INFO] 找到 2 个端口
+[2026-03-26 17:13:12.232][INFO] 获取所有已安装的板卡...
+[2026-03-26 17:13:12.233][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 17:13:12.249][INFO] 找到 2 个端口
+[2026-03-26 17:13:12.249][INFO] 获取所有已安装的板卡...
+[2026-03-26 17:13:12.249][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 17:13:12.551][INFO] 找到 38 个已安装的板卡
+[2026-03-26 17:13:12.551][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-26 17:13:12.599][INFO] 找到 38 个已安装的板卡
+[2026-03-26 17:13:12.600][INFO] 加载了 1 个平台，2 个端口
+[2026-03-26 17:13:12.600][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-26 17:13:22.784][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli compile --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast --verbose --build-path /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build --export-binaries /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-26 17:14:59.439][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli upload --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast -p /dev/ttyUSB0 --verbose --input-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-26 17:15:07.983][INFO] 获取板卡列表...
+[2026-03-26 17:15:07.983][INFO] 获取已安装的平台列表...
+[2026-03-26 17:15:07.984][INFO] 获取已安装库列表...
+[2026-03-26 17:15:07.984][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 17:15:07.996][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-26 17:15:08.009][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-26 17:15:08.369][INFO] 找到 1 个已安装的平台
+[2026-03-26 17:15:08.370][INFO] 搜索平台（全部）...
+[2026-03-26 17:15:08.370][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core search --additional-urls https://arduino.esp8266.com/stable/package_esp8266com_index.json --format json
+[2026-03-26 17:15:08.383][INFO] 找到 4 个已安装的库
+[2026-03-26 17:15:08.383][INFO] 搜索库: (全部)...
+[2026-03-26 17:15:08.383][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib search --format json
+[2026-03-26 17:15:08.733][INFO] 获取已安装的平台列表...
+[2026-03-26 17:15:08.733][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-26 17:15:09.101][INFO] 找到 1 个已安装的平台
+[2026-03-26 17:15:09.103][INFO] 找到 37 个可用平台
+[2026-03-26 17:15:09.104][INFO] 加载了 37 个平台
+[2026-03-26 17:15:09.372][INFO] 找到 2 个端口
+[2026-03-26 17:15:09.372][INFO] 获取所有已安装的板卡...
+[2026-03-26 17:15:09.372][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 17:15:09.722][INFO] 找到 38 个已安装的板卡
+[2026-03-26 17:15:09.722][INFO] 加载了 1 个平台，2 个端口
+[2026-03-26 17:15:09.723][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-26 17:15:13.829][INFO] 获取已安装库列表...
+[2026-03-26 17:15:13.829][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-26 17:15:14.215][INFO] 找到 4 个已安装的库
+[2026-03-26 17:15:14.278][INFO] 搜索到 9108 个库
+[2026-03-26 17:15:14.285][INFO] 加载了 9108 个库
+[2026-03-26 17:17:55.108][INFO] [SerialWebView] 加载保存的串口配置: {"baudRate":115200}
+[2026-03-26 17:17:55.114][INFO] [SerialService] 正在连接串口: /dev/ttyUSB0 @ 115200
+[2026-03-26 17:17:55.136][INFO] [SerialService] DTR=true, RTS=true
+[2026-03-26 17:17:55.136][INFO] [SerialService] 串口已连接: /dev/ttyUSB0
+[2026-03-26 17:17:55.138][INFO] [SerialWebView] 串口监视器已打开: /dev/ttyUSB0 @ 115200
+[2026-03-26 17:17:55.138][INFO] 串口监视器(WebView)已打开: /dev/ttyUSB0 @ 9600
+[2026-03-26 17:18:02.174][INFO] [SerialService] 串口已关闭
+[2026-03-26 17:18:02.174][INFO] [BoardDiscovery] 端口移除: /dev/ttyUSB0
+[2026-03-26 17:18:02.175][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-26 17:18:02.175][INFO] 刷新板卡列表...
+[2026-03-26 17:18:02.175][INFO] 获取板卡列表...
+[2026-03-26 17:18:02.175][INFO] 获取板卡列表...
+[2026-03-26 17:18:02.175][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 17:18:02.189][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 17:18:03.614][INFO] 找到 1 个端口
+[2026-03-26 17:18:03.614][INFO] 获取所有已安装的板卡...
+[2026-03-26 17:18:03.614][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 17:18:03.630][INFO] 找到 1 个端口
+[2026-03-26 17:18:03.630][INFO] 获取所有已安装的板卡...
+[2026-03-26 17:18:03.630][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 17:18:04.002][INFO] 找到 38 个已安装的板卡
+[2026-03-26 17:18:04.002][INFO] 加载了 1 个平台，1 个端口
+[2026-03-26 17:18:04.002][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-26 17:18:04.008][INFO] 找到 38 个已安装的板卡
+[2026-03-26 17:18:04.008][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-26 17:18:17.806][INFO] 执行命令 (带输出回调): "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli upload --fqbn esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast -p /dev/ttyUSB0 --verbose --input-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/build /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client
+[2026-03-26 17:18:24.630][INFO] [SerialWebView] 面板已关闭，串口连接已释放
+[2026-03-26 17:18:26.264][INFO] [SerialWebView] 加载保存的串口配置: {"baudRate":115200}
+[2026-03-26 17:18:26.266][INFO] [SerialService] 正在连接串口: /dev/ttyUSB0 @ 115200
+[2026-03-26 17:18:26.267][ERROR] [SerialService] 连接失败: Error: No such file or directory, cannot open /dev/ttyUSB0
+[2026-03-26 17:18:26.268][INFO] [SerialWebView] 串口监视器已打开: /dev/ttyUSB0 @ 115200
+[2026-03-26 17:18:26.268][INFO] 串口监视器(WebView)已打开: /dev/ttyUSB0 @ 9600
+[2026-03-26 17:18:32.078][INFO] [BoardDiscovery] 端口添加: /dev/ttyUSB0 - Serial Port (USB)
+[2026-03-26 17:18:32.079][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-26 17:18:32.079][INFO] 刷新板卡列表...
+[2026-03-26 17:18:32.079][INFO] 获取板卡列表...
+[2026-03-26 17:18:32.080][INFO] 获取板卡列表...
+[2026-03-26 17:18:32.081][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 17:18:32.099][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 17:18:33.473][INFO] 找到 2 个端口
+[2026-03-26 17:18:33.473][INFO] 获取所有已安装的板卡...
+[2026-03-26 17:18:33.473][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 17:18:33.486][INFO] 找到 2 个端口
+[2026-03-26 17:18:33.486][INFO] 获取所有已安装的板卡...
+[2026-03-26 17:18:33.487][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 17:18:33.825][INFO] 找到 38 个已安装的板卡
+[2026-03-26 17:18:33.826][INFO] 加载了 1 个平台，2 个端口
+[2026-03-26 17:18:33.826][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-26 17:18:33.829][INFO] 找到 38 个已安装的板卡
+[2026-03-26 17:18:33.829][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-26 17:19:06.468][INFO] [SerialService] 正在连接串口: /dev/ttyUSB0 @ 115200
+[2026-03-26 17:19:06.495][INFO] [SerialService] DTR=true, RTS=true
+[2026-03-26 17:19:06.495][INFO] [SerialService] 串口已连接: /dev/ttyUSB0
+[2026-03-26 17:20:01.181][INFO] [SerialService] 串口已关闭
+[2026-03-26 17:20:01.183][INFO] [BoardDiscovery] 端口移除: /dev/ttyUSB0
+[2026-03-26 17:20:01.183][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-26 17:20:01.183][INFO] 刷新板卡列表...
+[2026-03-26 17:20:01.184][INFO] 获取板卡列表...
+[2026-03-26 17:20:01.184][INFO] 获取板卡列表...
+[2026-03-26 17:20:01.185][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 17:20:01.203][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 17:20:02.524][INFO] 找到 1 个端口
+[2026-03-26 17:20:02.525][INFO] 获取所有已安装的板卡...
+[2026-03-26 17:20:02.525][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 17:20:02.541][INFO] 找到 1 个端口
+[2026-03-26 17:20:02.541][INFO] 获取所有已安装的板卡...
+[2026-03-26 17:20:02.542][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 17:20:02.892][INFO] 找到 38 个已安装的板卡
+[2026-03-26 17:20:02.892][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-26 17:20:02.897][INFO] 找到 38 个已安装的板卡
+[2026-03-26 17:20:02.897][INFO] 加载了 1 个平台，1 个端口
+[2026-03-26 17:20:02.897][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-26 17:49:56.000][INFO] [BoardDiscovery] 端口添加: /dev/ttyUSB0 - Serial Port (USB)
+[2026-03-26 17:49:56.000][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-26 17:49:56.000][INFO] 刷新板卡列表...
+[2026-03-26 17:49:56.000][INFO] 获取板卡列表...
+[2026-03-26 17:49:56.000][INFO] 获取板卡列表...
+[2026-03-26 17:49:56.001][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 17:49:56.012][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 17:49:57.354][INFO] 找到 2 个端口
+[2026-03-26 17:49:57.354][INFO] 获取所有已安装的板卡...
+[2026-03-26 17:49:57.355][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 17:49:57.370][INFO] 找到 2 个端口
+[2026-03-26 17:49:57.371][INFO] 获取所有已安装的板卡...
+[2026-03-26 17:49:57.371][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 17:49:57.690][INFO] 找到 38 个已安装的板卡
+[2026-03-26 17:49:57.691][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-26 17:49:57.717][INFO] 找到 38 个已安装的板卡
+[2026-03-26 17:49:57.717][INFO] 加载了 1 个平台，2 个端口
+[2026-03-26 17:49:57.717][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-26 17:51:28.286][INFO] [BoardDiscovery] 端口移除: /dev/ttyUSB0
+[2026-03-26 17:51:28.286][INFO] [BoardDiscovery] 检测到端口变化，刷新板卡列表
+[2026-03-26 17:51:28.286][INFO] 刷新板卡列表...
+[2026-03-26 17:51:28.287][INFO] 获取板卡列表...
+[2026-03-26 17:51:28.287][INFO] 获取板卡列表...
+[2026-03-26 17:51:28.288][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 17:51:28.311][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-26 17:51:29.631][INFO] 找到 1 个端口
+[2026-03-26 17:51:29.631][INFO] 获取所有已安装的板卡...
+[2026-03-26 17:51:29.632][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 17:51:29.649][INFO] 找到 1 个端口
+[2026-03-26 17:51:29.650][INFO] 获取所有已安装的板卡...
+[2026-03-26 17:51:29.650][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-26 17:51:29.967][INFO] 找到 38 个已安装的板卡
+[2026-03-26 17:51:29.967][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-26 17:51:29.977][INFO] 找到 38 个已安装的板卡
+[2026-03-26 17:51:29.977][INFO] 加载了 1 个平台，1 个端口
+[2026-03-26 17:51:29.977][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-26 18:15:58.849][INFO] Arduino CLI 插件正在停用...
+[2026-03-26 18:15:58.849][INFO] 串口监视器(Terminal)已释放
+[2026-03-26 18:15:58.849][INFO] 串口监视器(WebView)已释放
+[2026-03-26 18:15:58.849][INFO] [BoardDiscovery] 释放资源...
+[2026-03-26 18:15:58.849][INFO] [BoardDiscovery] 停止板卡发现监听
+[2026-03-26 18:15:58.849][INFO] [BoardDiscovery] 终止进程树，PID: 37163
+[2026-03-26 18:15:58.850][INFO] [BoardDiscovery] 资源已释放
+[2026-03-26 18:15:58.850][INFO] Arduino Extension 关闭
+──────────────────────────────────────────────────────────────────────
+[2026-03-26 18:15:58.872][FATAL] [Global] 未捕获的异常: Channel has been closed
+  Stack: Error: Channel has been closed
+	at i (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:508:3935)
+	at Object.info (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:508:4305)
+	at WT.info (/opt/visual-studio-code/resources/app/extensions/json-language-features/client/dist/node/jsonClientMain.js:14:709)
+	at ChildProcess.<anonymous> (/opt/visual-studio-code/resources/app/extensions/json-language-features/client/dist/node/jsonClientMain.js:19:48759)
+	at ChildProcess.emit (node:events:519:28)
+	at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+	at Process.callbackTrampoline (node:internal/async_hooks:130:17)
+
+======================================================================
+[2026-03-28 15:12:43.997] Arduino Extension 启动 (v0.2.1)
+  平台: linux x64
+  VS Code: 1.113.0
+  Node: v22.22.1
+======================================================================
+[2026-03-28 15:12:43.998][INFO] 板卡缓存目录: /home/alfaugus/.config/Code/User/globalStorage/oakiot.vscode-arduino-cli
+[2026-03-28 15:12:43.998][INFO] [BoardListHistory] 已初始化，加载了 0 个板卡记录，0 个端口记录
+[2026-03-28 15:12:44.000][INFO] [BuildOutputWebview] 编译日志缓存路径: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.vscode/build-output.log
+[2026-03-28 15:12:44.000][INFO] 刷新板卡列表...
+[2026-03-28 15:12:44.001][INFO] 获取板卡列表...
+[2026-03-28 15:12:44.001][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-28 15:12:44.012][INFO] 刷新板卡管理器...
+[2026-03-28 15:12:44.013][INFO] 获取已安装的平台列表...
+[2026-03-28 15:12:44.013][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-28 15:12:44.023][INFO] 获取已安装库列表...
+[2026-03-28 15:12:44.024][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-28 15:12:44.044][INFO] 已注册调试命令
+[2026-03-28 15:12:44.044][INFO] 正在检测 Arduino CLI...
+[2026-03-28 15:12:44.046][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-28 15:12:44.057][INFO] Arduino CLI 插件激活完成
+[2026-03-28 15:12:44.976][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-28 15:12:44.977][INFO] 使用全局共享下载目录: /home/alfaugus/.arduino-cli-shared/downloads
+[2026-03-28 15:12:44.982][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-28 15:12:44.994][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-28 15:12:44.994][INFO] Arduino CLI 已就绪: arduino-cli
+[2026-03-28 15:12:44.995][INFO] 版本: 1.4.1
+[2026-03-28 15:12:44.995][INFO] 刷新板卡列表...
+[2026-03-28 15:12:44.995][INFO] 获取板卡列表...
+[2026-03-28 15:12:44.995][INFO] 获取板卡列表...
+[2026-03-28 15:12:44.996][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-28 15:12:45.007][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board list --format json
+[2026-03-28 15:12:45.020][INFO] [BoardDiscovery] 启动板卡实时发现...
+[2026-03-28 15:12:45.033][INFO] [BoardDiscovery] 监听进程已启动
+[2026-03-28 15:12:45.033][INFO] 启动时自动更新 Library Index...
+[2026-03-28 15:12:45.035][INFO] 已加载项目配置: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/config.json
+[2026-03-28 15:12:45.035][INFO] 已加载项目配置: /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino/config.json
+[2026-03-28 15:12:45.037][INFO] 获取板卡详情: esp8266:esp8266:nodemcuv2...
+[2026-03-28 15:12:45.037][INFO] 从项目配置加载板卡: esp8266:esp8266:nodemcuv2:led=2,baud=115200,xtal=80,eesz=4M2M,dbg=Disabled,lvl=None____,ip=lm2f,vt=flash,exception=disabled,stacksmash=disabled,wipe=none,ssl=all,mmu=3232,non32xfer=fast
+[2026-03-28 15:12:45.038][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board details --fqbn esp8266:esp8266:nodemcuv2 --format json
+[2026-03-28 15:12:45.052][INFO] 从项目配置加载端口: /dev/ttyUSB0
+[2026-03-28 15:12:45.053][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-28 15:12:45.053][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli lib list --format json
+[2026-03-28 15:12:45.067][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-28 15:12:45.068][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli core list --format json
+[2026-03-28 15:12:45.975][INFO] 板卡 NodeMCU 1.0 (ESP-12E Module) 有 14 个配置选项
+[2026-03-28 15:12:45.976][INFO] 板卡详情已缓存: /home/alfaugus/.config/Code/User/globalStorage/oakiot.vscode-arduino-cli/esp8266_esp8266_nodemcuv2.json
+[2026-03-28 15:12:45.976][INFO] 获取板卡详情成功: NodeMCU 1.0 (ESP-12E Module), 14 个配置选项
+[2026-03-28 15:12:45.976][INFO] 找到 4 个已安装的库
+[2026-03-28 15:12:46.070][INFO] 找到 1 个已安装的平台
+[2026-03-28 15:12:47.003][INFO] 找到 0 个端口
+[2026-03-28 15:12:47.003][INFO] 获取所有已安装的板卡...
+[2026-03-28 15:12:47.003][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-28 15:12:47.016][INFO] 找到 1 个端口
+[2026-03-28 15:12:47.016][INFO] 获取所有已安装的板卡...
+[2026-03-28 15:12:47.016][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-28 15:12:47.029][INFO] 找到 1 个端口
+[2026-03-28 15:12:47.030][INFO] 获取所有已安装的板卡...
+[2026-03-28 15:12:47.030][INFO] 执行命令: "arduino-cli" --config-dir /home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli board listall --format json
+[2026-03-28 15:12:47.949][INFO] 找到 38 个已安装的板卡
+[2026-03-28 15:12:47.949][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-28 15:12:47.950][INFO] 找到 38 个已安装的板卡
+[2026-03-28 15:12:47.951][INFO] 加载了 1 个平台，0 个端口
+[2026-03-28 15:12:47.951][INFO] 从内存缓存获取板卡详情: esp8266:esp8266:nodemcuv2
+[2026-03-28 15:12:47.952][INFO] 找到 38 个已安装的板卡
+[2026-03-28 15:12:47.952][INFO] 加载了 1 个平台，共 38 个板卡
+[2026-03-28 15:12:55.569][INFO] Arduino CLI 插件正在停用...
+[2026-03-28 15:12:55.569][INFO] 串口监视器(Terminal)已释放
+[2026-03-28 15:12:55.570][INFO] 串口监视器(WebView)已释放
+[2026-03-28 15:12:55.570][INFO] [BoardDiscovery] 释放资源...
+[2026-03-28 15:12:55.570][INFO] [BoardDiscovery] 停止板卡发现监听
+[2026-03-28 15:12:55.570][INFO] [BoardDiscovery] 终止进程树，PID: 7829
+[2026-03-28 15:12:55.570][INFO] [BoardDiscovery] 资源已释放
+[2026-03-28 15:12:55.570][INFO] Arduino Extension 关闭
+──────────────────────────────────────────────────────────────────────
+[2026-03-28 15:12:55.590][FATAL] [Global] 未捕获的异常: Channel has been closed
+  Stack: Error: Channel has been closed
+	at i (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:508:3935)
+	at Object.info (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:508:4305)
+	at WT.info (/opt/visual-studio-code/resources/app/extensions/json-language-features/client/dist/node/jsonClientMain.js:14:709)
+	at ChildProcess.<anonymous> (/opt/visual-studio-code/resources/app/extensions/json-language-features/client/dist/node/jsonClientMain.js:19:48759)
+	at ChildProcess.emit (node:events:519:28)
+	at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+	at Process.callbackTrampoline (node:internal/async_hooks:130:17)

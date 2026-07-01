@@ -1,0 +1,29 @@
+{
+  "configurations": [
+    {
+      "name": "Arduino (esp8266:esp8266:nodemcuv2)",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "/home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/data/packages/esp8266/hardware/esp8266/3.1.2/cores/esp8266",
+        "/home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/data/packages/esp8266/hardware/esp8266/3.1.2/variants/nodemcu",
+        "/home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/data/packages/esp8266/hardware/esp8266/3.1.2/libraries/**",
+        "/home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/data/packages/esp8266/tools/xtensa-lx106-elf-gcc/3.1.0-gcc10.3-e5f9fec/include/**",
+        "/home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/data/packages/esp8266/tools/xtensa-lx106-elf-gcc/3.1.0-gcc10.3-e5f9fec/lib/gcc/xtensa-lx106-elf/10.3.0/include/**",
+        "/home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/data/packages/esp8266/tools/xtensa-lx106-elf-gcc/3.1.0-gcc10.3-e5f9fec/xtensa-lx106-elf/include/**",
+        "/home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/user/libraries/**"
+      ],
+      "defines": [
+        "ARDUINO=10819",
+        "USBCON",
+        "ARDUINO_ARCH_ESP8266",
+        "ARDUINO_ESP8266_NODEMCU_ESP12E",
+        "ESP8266"
+      ],
+      "compilerPath": "/home/alfaugus/data/Projects/Arduino/MQTT-Client/MQTT-Client/.arduino-cli/data/packages/esp8266/tools/xtensa-lx106-elf-gcc/3.1.0-gcc10.3-e5f9fec/bin/xtensa-lx106-elf-g++",
+      "cStandard": "c11",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "linux-gcc-x64"
+    }
+  ],
+  "version": 4
+}
